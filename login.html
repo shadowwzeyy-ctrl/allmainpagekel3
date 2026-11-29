@@ -1,40 +1,30 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#080a12">
     <title>Member Login | Group Directory</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <div class="background-grid"></div>
+    <div class="background-grid" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="container">
-
         <header class="header">
-
-            <a href="index.html" class="logo">
-                GD<span>.</span>
-            </a>
+            <a href="index.html" class="logo">GD<span>//</span></a>
 
             <div class="system-status">
                 <span class="status-dot"></span>
-                SYSTEM ONLINE
+                <span>SYSTEM ONLINE</span>
             </div>
-
         </header>
 
         <section class="login-section">
-
             <div class="login-card">
-
                 <p class="subtitle">
-                    GROUP DIRECTORY / AUTHENTICATION
+                    <span>◆</span> GROUP DIRECTORY / AUTHENTICATION
                 </p>
 
                 <div class="avatar" id="initial">--</div>
@@ -51,13 +41,13 @@
                 </div>
 
                 <form id="loginForm">
-
                     <div class="input-group">
                         <label for="username">USERNAME</label>
                         <input
                             type="text"
                             id="username"
                             placeholder="Enter username"
+                            autocomplete="username"
                             required
                         >
                     </div>
@@ -68,34 +58,31 @@
                             type="password"
                             id="password"
                             placeholder="Enter password"
+                            autocomplete="current-password"
                             required
                         >
                     </div>
 
                     <button type="submit">
-                        ACCESS PROFILE →
+                        <span>ACCESS PROFILE</span>
+                        <span class="button-arrow">↗</span>
                     </button>
 
-                    <p id="message"></p>
-
+                    <p id="message" aria-live="polite"></p>
                 </form>
 
                 <a href="index.html" class="back-link">
-                    ← BACK TO DIRECTORY
+                    <span>←</span> BACK TO DIRECTORY
                 </a>
-
             </div>
-
         </section>
 
-        <footer>
-            <span>GROUP DIRECTORY © 2026</span>
-            <span>BUILT WITH TECHNOLOGY.</span>
+        <footer class="footer">
+            <span>GROUP DIRECTORY <b>©</b> 2026</span>
+            <span>NEON DISTRICT <i>◆</i> CONNECTION ACTIVE</span>
         </footer>
-
     </main>
 
     <script src="script.js"></script>
-
 </body>
 </html>
