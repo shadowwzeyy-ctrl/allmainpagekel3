@@ -1,146 +1,199 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Group Directory | Members</title>
+    <meta name="theme-color" content="#080a12">
+    <title>Group Directory | Neon District</title>
     <link rel="stylesheet" href="main.css">
 </head>
 <body>
+    <div class="background-grid" aria-hidden="true"></div>
 
-    <div class="background-grid"></div>
+    <svg class="lightning-overlay" viewBox="0 0 1440 900"
+         preserveAspectRatio="none" aria-hidden="true">
+        <g class="bolt-group bolt-cyan">
+            <path class="bolt" d="M930 -20 L865 85 L920 126 L830 220 L876 258 L752 365 L802 407 L642 550 L690 594 L558 760" />
+            <path class="bolt branch" d="M830 220 L731 216 L690 275 L610 293" />
+            <path class="bolt branch" d="M752 365 L855 348 L909 398 L1015 410" />
+            <path class="bolt branch" d="M642 550 L555 530 L510 580 L432 594" />
+        </g>
+
+        <g class="bolt-group bolt-pink">
+            <path class="bolt" d="M280 -20 L340 83 L292 126 L385 225 L346 270 L470 378 L424 423 L560 552 L510 600 L650 760" />
+            <path class="bolt branch" d="M385 225 L485 217 L528 270 L608 286" />
+            <path class="bolt branch" d="M470 378 L370 360 L318 410 L220 421" />
+        </g>
+    </svg>
+
+    <div class="power-flash" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="container">
-
         <header class="header">
-            <a href="index.html" class="logo">GD<span>.</span></a>
+            <a href="index.html" class="logo">GD<span>//</span></a>
 
             <div class="system-status">
                 <span class="status-dot"></span>
-                SYSTEM ONLINE
+                <span>SYSTEM ONLINE</span>
             </div>
         </header>
 
-        <section class="intro">
-            <p class="subtitle">WELCOME TO OUR DIGITAL SPACE</p>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span>◆</span> NEON DISTRICT / MEMBER DATABASE</p>
 
-            <h1>GROUP <span>DIRECTORY</span></h1>
+                <h1>ENTER THE<br><span>DIRECTORY</span></h1>
 
-            <p class="description">
-                A centralized space to explore our members and their
-                individual digital profiles.
-            </p>
+                <p class="hero-description">
+                    Satu ruang digital untuk mengenal enam anggota dan
+                    membuka profil masing-masing.
+                </p>
+
+                <a class="primary-button" href="#members">
+                    <span>EXPLORE MEMBERS</span>
+                    <span class="button-arrow">↘</span>
+                </a>
+            </div>
+
+            <aside class="hero-panel" aria-label="Informasi direktori">
+                <div class="panel-top">
+                    <span>NETWORK STATUS</span>
+                    <span class="panel-light"></span>
+                </div>
+
+                <p class="panel-label">DIRECTORY DATA</p>
+
+                <div class="stat-row">
+                    <span>REGISTERED MEMBERS</span>
+                    <strong>06</strong>
+                </div>
+
+                <div class="stat-row">
+                    <span>AVAILABLE PROFILES</span>
+                    <strong>06</strong>
+                </div>
+
+                <div class="stat-row">
+                    <span>DATABASE YEAR</span>
+                    <strong>2026</strong>
+                </div>
+
+                <div class="panel-footer">
+                    <span>CONNECTION SECURE</span>
+                    <span>● ● ●</span>
+                </div>
+            </aside>
         </section>
 
-        <section class="member-section">
-
+        <section class="member-section" id="members">
             <div class="section-heading">
-                <h2>MEMBER LIST</h2>
-                <span>06 MEMBERS / 2026</span>
+                <div>
+                    <p class="section-kicker">01 / SELECT YOUR PROFILE</p>
+                    <h2>MEMBER <span>ROSTER</span></h2>
+                </div>
+                <p class="member-count">06 ENTRIES FOUND</p>
             </div>
 
             <div class="member-grid">
-
-                <!-- MEMBER 01 -->
                 <a href="login.html?member=zulfan" class="member-card">
                     <div class="photo-container">
                         <img src="foto-zulfan-firdaus.jpg" alt="Zulfan Firdaus">
-                        <span class="member-number">01</span>
+                        <span class="member-number">NO. 01</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 01</p>
                         <h3>Zulfan Firdaus</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
 
-                <!-- MEMBER 02 -->
                 <a href="login.html?member=reiki" class="member-card">
                     <div class="photo-container">
                         <img src="foto-reiki-putra-hidayat.jpg" alt="Reiki Putra Hidayat">
-                        <span class="member-number">02</span>
+                        <span class="member-number">NO. 02</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 02</p>
                         <h3>Reiki Putra Hidayat</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
 
-                <!-- MEMBER 03 -->
                 <a href="login.html?member=akif" class="member-card">
                     <div class="photo-container">
                         <img src="foto-akif-rifki-litardo.jpg" alt="Akif Rifki Litardo">
-                        <span class="member-number">03</span>
+                        <span class="member-number">NO. 03</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 03</p>
                         <h3>Akif Rifki Litardo</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
 
-                <!-- MEMBER 04 -->
                 <a href="login.html?member=gavin" class="member-card">
                     <div class="photo-container">
                         <img src="foto-gavin-andrian-wirasana.jpg" alt="Gavin Andrian Wirasana">
-                        <span class="member-number">04</span>
+                        <span class="member-number">NO. 04</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 04</p>
                         <h3>Gavin Andrian Wirasana</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
 
-                <!-- MEMBER 05 -->
                 <a href="login.html?member=isna" class="member-card">
                     <div class="photo-container">
                         <img src="foto-isna-yakuta-sungkar.jpg" alt="Isna Yakuta Sungkar">
-                        <span class="member-number">05</span>
+                        <span class="member-number">NO. 05</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 05</p>
                         <h3>Isna Yakuta Sungkar</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
 
-                <!-- MEMBER 06 -->
                 <a href="login.html?member=syalwa" class="member-card">
                     <div class="photo-container">
                         <img src="foto-syalwa-khumaira.jpg" alt="Syalwa Khumaira">
-                        <span class="member-number">06</span>
+                        <span class="member-number">NO. 06</span>
                         <span class="view-icon">↗</span>
                     </div>
-
                     <div class="member-info">
                         <p class="member-role">GROUP MEMBER / 06</p>
                         <h3>Syalwa Khumaira</h3>
-                        <span class="member-status">AVAILABLE</span>
+                        <span class="member-status"><i></i> PROFILE READY</span>
                     </div>
                 </a>
-
             </div>
         </section>
 
-        <footer>
-            <span>GROUP DIRECTORY © 2026</span>
-            <span>BUILT WITH TECHNOLOGY.</span>
+        <section class="about-panel">
+            <span class="about-index">02</span>
+
+            <div class="about-copy">
+                <p class="section-kicker">ABOUT THIS SPACE</p>
+                <h2>ONE GROUP.<br><span>SIX PROFILES.</span></h2>
+            </div>
+
+            <p class="about-description">
+                Group Directory adalah halaman untuk menemukan profil anggota.
+                Pilih kartu anggota untuk melanjutkan ke halaman login masing-masing.
+            </p>
+        </section>
+
+        <footer class="footer">
+            <span>GROUP DIRECTORY <b>©</b> 2026</span>
+            <span>NEON DISTRICT <i>◆</i> CONNECTION ACTIVE</span>
         </footer>
-
     </main>
-
 </body>
 </html>
